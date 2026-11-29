@@ -51,6 +51,11 @@
     },
     {
       "@type": "Question",
+      "name": "How many tiles do I need for a 12×10 room?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A 12 ft × 10 ft room is 120 sq ft. With 12 × 12 in tiles (1 sq ft each) and a 10% waste allowance, you need 132 tiles, which is 14 boxes of 10. For a diagonal layout, use 15% waste instead — that is 138 tiles, still 14 boxes." }
+    },
+    {
+      "@type": "Question",
       "name": "How much mulch do I need for a 100 sq ft bed?",
       "acceptedAnswer": { "@type": "Answer", "text": "At 3 inches deep, a 100 sq ft bed needs 25 cubic feet of mulch — 0.93 cubic yards in bulk, or 13 bags of 2 cu ft. A 200 sq ft bed at the same depth needs 50 cubic feet — 1.85 cubic yards, or 25 bags." }
     },
@@ -359,7 +364,7 @@
           <div class="field"><label for="t-waste">Waste allowance <span class="unit">(%)</span></label><input id="t-waste" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
           <div class="field"><label for="t-box">Tiles per box</label><input id="t-box" type="number" inputmode="numeric" min="1" step="1" value="10"></div>
         </div>
-        <p class="note">Use 10% waste for straight layouts, 15%+ for diagonal patterns. Grout: as a rough guide, a standard 10-lb bag of grout typically covers around 90–100 sq ft with 12×12 tiles and 1/8-in joints — always check the coverage printed on your grout bag, because joint width and tile thickness change it a lot. <a href="#guide-sqft">Why waste % matters →</a></p>
+        <p class="note">Use 10% waste for straight layouts, 15%+ for diagonal patterns. Grout: as a rough guide, a standard 10-lb bag of grout typically covers around 90–100 sq ft with 12×12 tiles and 1/8-in joints — always check the coverage printed on your grout bag, because joint width and tile thickness change it a lot. <a href="#guide-sqft">Why waste % matters →</a> <a href="#guide-tile">Read the tile guide →</a></p>
       </div>
       <div class="results" aria-live="polite">
         <h4>Results</h4>
@@ -441,6 +446,16 @@
     <a class="cta" href="#mulch-gravel">Open the Mulch &amp; Gravel Calculator</a>
   </article>
 
+  <article class="guide" id="guide-tile">
+    <h3>How many tiles do I need for a room?</h3>
+    <p>Tile maths has three steps: work out the floor area, add a waste allowance for cuts and breakages, then divide by the area of one tile — and round up to whole boxes, because you can't buy part of a box. A 12 × 12 in tile covers exactly 1 sq ft, so for those the tile count is just the area plus waste; larger tiles divide the count by the tile area.</p>
+    <div class="ex">12 ft × 10 ft = 120 sq ft · 120 × 1.10 = 132 tiles · 132 ÷ 10 = 13.2, rounded up to 14 boxes</div>
+    <p><b>Worked example:</b> a 12 × 10 ft room is <b>120 sq ft</b>. With 12 × 12 in tiles (1 sq ft each) and the standard 10% waste allowance, that's 120 × 1.10 = <b>132 tiles</b>. At 10 tiles per box, 132 ÷ 10 = 13.2, so you buy <b>14 boxes</b> — the two spare tiles are your repair stock.</p>
+    <p><b>Choosing your waste %:</b> use <b>10%</b> for straight layouts in rectangular rooms. Diagonal patterns, herringbone, or rooms with lots of corners and cuts waste more — use <b>15%</b> or higher. On the same 120 sq ft room, 15% waste means 138 tiles, which still works out to 14 boxes of 10 — but don't count on that coincidence; run your own numbers in the calculator.</p>
+    <p><b>Bigger tiles, fewer tiles:</b> a 24 × 24 in tile covers 4 sq ft, so the same room needs only 132 ÷ 4 = <b>33 tiles</b>, or <b>4 boxes</b> of 10. Fewer tiles also means fewer grout lines — but large tiles are heavier, harder to cut, and show up uneven floors more, so check your floor is flat before committing.</p>
+    <a class="cta" href="#tile">Open the Tile Calculator</a>
+  </article>
+
 
   <!-- FAQ -->
   <h2 class="sec" id="faq">Frequently asked questions</h2>
@@ -457,6 +472,10 @@
   <details class="faq">
     <summary>How much extra should I buy for waste?</summary>
     <p>For tile and flooring, 10% extra is the standard starting point for straight layouts in rectangular rooms. Use 15% or more for diagonal layouts, patterned tiles, or rooms with many corners and cuts. The waste allowance covers cuts, breakages and mistakes, and leaves you a few spares for future repairs.</p>
+  </details>
+  <details class="faq">
+    <summary>How many tiles do I need for a 12×10 room?</summary>
+    <p>A 12 ft × 10 ft room is 120 sq ft. With 12 × 12 in tiles (1 sq ft each) and a 10% waste allowance, you need 132 tiles, which is 14 boxes of 10. For a diagonal layout, use 15% waste instead — that is 138 tiles, still 14 boxes. <a href="#guide-tile">Read the tile guide</a> for the full worked example.</p>
   </details>
   <details class="faq">
     <summary>How much mulch do I need for a 100 sq ft bed?</summary>
@@ -515,6 +534,7 @@
           <li><a href="#guide-paint">How much paint for a room?</a></li>
           <li><a href="#guide-sqft">How to measure square footage</a></li>
           <li><a href="#guide-mulch">How much mulch do I need?</a></li>
+          <li><a href="#guide-tile">How many tiles do I need for a room?</a></li>
         </ul>
       </div>
       <div>
