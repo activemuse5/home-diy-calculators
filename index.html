@@ -56,6 +56,11 @@
     },
     {
       "@type": "Question",
+      "name": "How much flooring do I need for a 200 sq ft room?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A 200 sq ft room with the standard 10% waste allowance needs 220 sq ft of flooring coverage. At 20 sq ft per box, that is exactly 11 boxes. With a 15% allowance for a diagonal or herringbone layout, you need 230 sq ft of coverage — 12 boxes." }
+    },
+    {
+      "@type": "Question",
       "name": "How much mulch do I need for a 100 sq ft bed?",
       "acceptedAnswer": { "@type": "Answer", "text": "At 3 inches deep, a 100 sq ft bed needs 25 cubic feet of mulch — 0.93 cubic yards in bulk, or 13 bags of 2 cu ft. A 200 sq ft bed at the same depth needs 50 cubic feet — 1.85 cubic yards, or 25 bags." }
     },
@@ -391,7 +396,7 @@
           <div class="field"><label for="f-cov">Coverage per box <span class="unit">(sq ft)</span></label><input id="f-cov" type="number" inputmode="decimal" min="0" step="any" value="20"></div>
           <div class="field"><label for="f-waste">Waste allowance <span class="unit">(%)</span></label><input id="f-waste" type="number" inputmode="decimal" min="0" step="any" value="10"></div>
         </div>
-        <p class="note">10% waste suits straight plank layouts; herringbone and diagonal patterns need 15% or more. Buy all boxes from the same batch/dye lot where possible, and keep one spare box for future repairs. <a href="#guide-sqft">Why waste % matters →</a></p>
+        <p class="note">10% waste suits straight plank layouts; herringbone and diagonal patterns need 15% or more. Buy all boxes from the same batch/dye lot where possible, and keep one spare box for future repairs. <a href="#guide-sqft">Why waste % matters →</a> <a href="#guide-flooring">Read the flooring guide →</a></p>
       </div>
       <div class="results" aria-live="polite">
         <h4>Results</h4>
@@ -456,6 +461,17 @@
     <a class="cta" href="#tile">Open the Tile Calculator</a>
   </article>
 
+  <article class="guide" id="guide-flooring">
+    <h3>How much flooring do I need for a room?</h3>
+    <p>Flooring is sold by the box, and every box covers a fixed area printed on its label — so the question is really two questions: how much floor do you have, and how many boxes cover that floor plus waste? Start by measuring the room's length and width in feet and multiplying them to get the area. Then add a waste allowance for the planks cut at the end of each row and any mistakes, and divide the total coverage needed by the square footage per box — rounding up to whole boxes, because you can't buy part of a box.</p>
+    <div class="ex">200 sq ft × 1.10 = 220 sq ft · 220 ÷ 20 = 11.0, so 11 boxes</div>
+    <p><b>Worked example:</b> a room of <b>200 sq ft</b> with the standard 10% waste allowance needs 200 × 1.10 = <b>220 sq ft</b> of flooring coverage. At <b>20 sq ft per box</b> — the coverage the calculator uses as its default — that's 220 ÷ 20 = 11.0, so you buy <b>11 boxes</b>.</p>
+    <p><b>Worked example — a trickier layout:</b> the same 200 sq ft room laid in a herringbone or diagonal pattern needs a <b>15%</b> waste allowance instead of 10%. That is 200 × 1.15 = <b>230 sq ft</b> of coverage, and 230 ÷ 20 = 11.5, rounded up to <b>12 boxes</b>. One extra box is the whole price of the fancier pattern here — worth knowing before you fall in love with it.</p>
+    <p><b>Irregular rooms:</b> for an L-shaped room, split the floor into rectangles, work out each one, and add them — exactly as the square footage guide shows. A room made of a 12 × 10 ft rectangle (120 sq ft) plus a 6 × 4 ft alcove (24 sq ft) is 144 sq ft in total. With 10% waste that's 144 × 1.10 = <b>158.4 sq ft</b> of coverage, and 158.4 ÷ 20 = 7.92, so you buy <b>8 boxes</b>.</p>
+    <p><b>Choosing your waste % and box size:</b> use <b>10%</b> for straight plank layouts in rectangular rooms and <b>15% or more</b> for diagonal, herringbone or heavily cut layouts. Box coverage varies by product — always use the square footage printed on your box, not a remembered figure, and enter it in the calculator. Buy all your boxes from the same batch or dye lot where possible so the colour matches, keep one spare box for future repairs, and remember underlayment is separate: you need enough to match the room area itself (200 sq ft of underlayment for a 200 sq ft room), not the waste-adjusted figure.</p>
+    <a class="cta" href="#flooring">Open the Flooring Calculator</a>
+  </article>
+
 
   <!-- FAQ -->
   <h2 class="sec" id="faq">Frequently asked questions</h2>
@@ -476,6 +492,10 @@
   <details class="faq">
     <summary>How many tiles do I need for a 12×10 room?</summary>
     <p>A 12 ft × 10 ft room is 120 sq ft. With 12 × 12 in tiles (1 sq ft each) and a 10% waste allowance, you need 132 tiles, which is 14 boxes of 10. For a diagonal layout, use 15% waste instead — that is 138 tiles, still 14 boxes. <a href="#guide-tile">Read the tile guide</a> for the full worked example.</p>
+  </details>
+  <details class="faq">
+    <summary>How much flooring do I need for a 200 sq ft room?</summary>
+    <p>A 200 sq ft room with the standard 10% waste allowance needs 220 sq ft of flooring coverage. At 20 sq ft per box, that is exactly 11 boxes. With a 15% allowance for a diagonal or herringbone layout, you need 230 sq ft of coverage — 12 boxes. <a href="#guide-flooring">Read the flooring guide</a> for the full worked example.</p>
   </details>
   <details class="faq">
     <summary>How much mulch do I need for a 100 sq ft bed?</summary>
@@ -535,6 +555,7 @@
           <li><a href="#guide-sqft">How to measure square footage</a></li>
           <li><a href="#guide-mulch">How much mulch do I need?</a></li>
           <li><a href="#guide-tile">How many tiles do I need for a room?</a></li>
+          <li><a href="#guide-flooring">How much flooring do I need for a room?</a></li>
         </ul>
       </div>
       <div>
