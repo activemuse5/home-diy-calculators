@@ -47,6 +47,11 @@
     },
     {
       "@type": "Question",
+      "name": "How much extra paint do I need for two coats?",
+      "acceptedAnswer": { "@type": "Answer", "text": "For a 12 × 10 ft room with 8 ft ceilings, one door and two windows, one coat needs 0.86 gallons, so buy 1 gallon; two coats need 1.72 gallons, so buy 2 gallons — one extra gallon in this room. A second coat doubles the area to cover, but because the calculator rounds up to whole gallons, you often need just one more gallon, not double the tins. Read the two-coat paint guide for the full worked example." }
+    },
+    {
+      "@type": "Question",
       "name": "How much extra should I buy for waste?",
       "acceptedAnswer": { "@type": "Answer", "text": "For tile and flooring, 10% extra is the standard starting point for straight layouts in rectangular rooms. Use 15% or more for diagonal layouts, patterned tiles, or rooms with many corners and cuts. The waste allowance covers cuts, breakages and mistakes, and leaves you a few spares for future repairs." }
     },
@@ -275,7 +280,7 @@
           <div class="field"><label for="p-cov">Coverage <span class="unit">(sq ft per gallon)</span></label><input id="p-cov" type="number" inputmode="decimal" min="1" step="any" value="350"></div>
         </div>
         <div class="check"><input type="checkbox" id="p-ceil"><label for="p-ceil">Include the ceiling (adds length × width)</label></div>
-        <p class="note">350 sq ft per gallon is a typical wall-paint coverage; rough or unprimed surfaces cover less — check the tin. Primer is separate: one coat of primer uses roughly the single-coat figure. <a href="#guide-paint">Read the paint guide →</a></p>
+        <p class="note">350 sq ft per gallon is a typical wall-paint coverage; rough or unprimed surfaces cover less — check the tin. Primer is separate: one coat of primer uses roughly the single-coat figure. <a href="#guide-paint">Read the paint guide →</a> <a href="#guide-paint-two-coats">Two coats: how much extra paint? →</a></p>
       </div>
       <div class="results" aria-live="polite">
         <h4>Results</h4>
@@ -473,6 +478,17 @@
     <a class="cta" href="#flooring">Open the Flooring Calculator</a>
   </article>
 
+  <article class="guide" id="guide-paint-two-coats">
+    <h3>Two coats of paint: how much extra paint do you need?</h3>
+    <p>A second coat doubles the area you have to cover — but it does not always double the number of tins you buy, because paint is sold in whole gallons and the calculator rounds up. The maths is the same as the paint guide: wall area × coats ÷ coverage per gallon.</p>
+    <div class="ex">301 sq ft × 1 coat ÷ 350 = 0.86 gal (buy 1) · 301 sq ft × 2 coats ÷ 350 = 1.72 gal (buy 2)</div>
+    <p><b>Worked example:</b> a 12 × 10 ft room with 8 ft ceilings, one door and two windows has <b>301 sq ft</b> of paintable wall. One coat needs 301 ÷ 350 = <b>0.86 gallons, so buy 1 gallon</b>. Two coats cover 602 sq ft and need 602 ÷ 350 = <b>1.72 gallons, so buy 2 gallons</b>. The second coat costs you one extra gallon here — not a second full shopping trip's worth of paint, because the 0.86-gallon first coat left 0.14 gallons spare in the tin.</p>
+    <p><b>Worked example — a bigger room:</b> a 15 × 12 ft room with 9 ft ceilings, two doors and three windows has 2 × (15 + 12) × 9 = 486 sq ft of wall, minus 42 sq ft for the doors and 45 sq ft for the windows — <b>399 sq ft</b>. One coat needs 399 ÷ 350 = <b>1.14 gallons, so buy 2 gallons</b>. Two coats cover 798 sq ft and need 798 ÷ 350 = <b>2.28 gallons, so buy 3 gallons</b>. Again, the second coat adds one gallon to the purchase.</p>
+    <p><b>When do you actually need a second coat?</b> Almost always, if you want an even finish: a single coat over a different colour, over bare drywall or plaster, or over a patch repair usually shows through — thin spots, roller marks and the old colour ghosting at the edges. One coat can be enough when you are repainting the same colour over a sound, clean wall in good condition. Dark colours over light walls (and light over dark) are the classic two-coat jobs, and so is any wall that has been patched or primed in places. Primer is separate: one coat of primer uses roughly the single-coat figure above.</p>
+    <p><b>Don't forget the ceiling:</b> if you tick "Include the ceiling" in the calculator, it adds length × width to the area before multiplying by coats. For the 12 × 10 ft room that is 301 + 120 = <b>421 sq ft</b> per coat — two coats cover 842 sq ft, need 842 ÷ 350 = <b>2.41 gallons, so buy 3 gallons</b>.</p>
+    <a class="cta" href="#paint">Open the Paint Calculator</a>
+  </article>
+
 
   <!-- FAQ -->
   <h2 class="sec" id="faq">Frequently asked questions</h2>
@@ -485,6 +501,10 @@
   <details class="faq">
     <summary>How many gallons of paint do I need for a 12×10 room?</summary>
     <p>For a 12 ft × 10 ft room with 8 ft ceilings, one door and two windows, the paintable wall area is 301 sq ft. At two coats and 350 sq ft of coverage per gallon, you need 1.72 gallons, so buy 2 gallons. One coat would need about 0.86 gallons, so buy 1 gallon.</p>
+  </details>
+  <details class="faq">
+    <summary>How much extra paint do I need for two coats?</summary>
+    <p>For a 12 × 10 ft room with 8 ft ceilings, one door and two windows, one coat needs 0.86 gallons, so buy 1 gallon; two coats need 1.72 gallons, so buy 2 gallons — one extra gallon in this room. A second coat doubles the area to cover, but because the calculator rounds up to whole gallons, you often need just one more gallon, not double the tins. <a href="#guide-paint-two-coats">Read the two-coat paint guide</a> for the full worked example.</p>
   </details>
   <details class="faq">
     <summary>How much extra should I buy for waste?</summary>
@@ -554,6 +574,7 @@
         <ul>
           <li><a href="#guide-concrete">How much concrete do I need?</a></li>
           <li><a href="#guide-paint">How much paint for a room?</a></li>
+          <li><a href="#guide-paint-two-coats">Two coats of paint: how much extra?</a></li>
           <li><a href="#guide-sqft">How to measure square footage</a></li>
           <li><a href="#guide-mulch">How much mulch do I need?</a></li>
           <li><a href="#guide-tile">How many tiles do I need for a room?</a></li>
